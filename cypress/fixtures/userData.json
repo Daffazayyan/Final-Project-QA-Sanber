@@ -1,0 +1,19 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/",
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidUser": {
+    "username": "WrongAdmin",
+    "password": "wrongpassword"
+  },
+  "directorySearch": {
+    "employeeName": "Odis",
+    "jobTitle": "Account Assistant",
+    "noRecordsMessage": "No Records Found"
+  },
+  "forgotPassword": {
+    "successMessage": "Reset Password link sent successfully"
+  }
+}
